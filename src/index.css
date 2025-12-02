@@ -1,0 +1,46 @@
+:root {
+  --bg-dark: #020617;
+  --bg-card: #0f172a;
+  --primary: #3b82f6;
+  --primary-glow: #60a5fa;
+  --secondary: #1e3a8a;
+  --accent: #8b5cf6;
+  --text-main: #ffffff;
+  --text-muted: #94a3b8;
+  
+  --font-main: 'Outfit', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  overflow-x: hidden;
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 0%, #1e1b4b 0%, #020617 60%);
+}
+
+button {
+  font-family: var(--font-main);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
